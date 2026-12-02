@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enchanted Locks | Contact</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+
+<!-- Header & Navigation -->
+    <header>
+        <h1>Enchanted Locks</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="index.html#mywork">My Work</a></li>
+                <li><a href="bookingpage.html">Appointments</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<!-- Main Content -->
+    <main>
+        <section>
+            <h2>Contact Nina</h2>
+            <p>Got a question about a bold new look, product recommendations, or booking an appointment? Fill out the form below!</p>
+
+            <form id="contactForm" class="booking-form">
+                <!-- Name -->
+                <div class="form-group">
+                    <label for="name" class="required-label">Name</label>
+                    <input type="text" id="name" name="name" required minlength="2" placeholder="Enter your name">
+                </div>
+
+<!-- Email Address -->
+                <div class="form-group">
+                    <label for="email" class="required-label">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="you@example.com">
+                </div>
+
+<!-- Inquiry Type -->
+                <div class="form-group">
+                    <label for="inquiryType" class="required-label">Inquiry Type</label>
+                    <select id="inquiryType" name="inquiryType" required>
+                        <option value="">-- Select an Inquiry Type --</option>
+                        <option value="product recommendations">product recommendations</option>
+                        <option value="general questions">general questions</option>
+                    </select>
+                </div>
+
+                <!-- Additional Details -->
+                <div class="form-group">
+                    <label for="additionalDetails" class="required-label">Additional Details</label>
+                    <textarea id="additionalDetails" name="additionalDetails" rows="4" required minlength="10" placeholder="Write your message here..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Enchanted Locks. Stay Bold.</p>
+    </footer>
+
+<script>
+        document.getElementById("contactForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            let name = document.getElementById("name").value.trim();
+
+            if (name === "") {
+                alert("Please enter your name.");
+                return;
+            }
+
+            alert("Thanks for reaching out, " + name + "!");
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
