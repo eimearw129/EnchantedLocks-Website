@@ -22,8 +22,8 @@ body {
             0 0 48px rgba(0, 242, 254, 0.5);
     }
 }
-/* Navigation bar and header styling */
 
+/* Navigation bar and header styling */
 header {
     text-align: center; 
     padding: 20px 0;
@@ -64,65 +64,6 @@ nav a {
 nav a:hover {
     background-color: #ff2a85;
     color: #ffffff;
-}
-
-/* Toggle dark/light mode */
-body.light-mode {
-    background: #ffffff;
-    color: #121016;
-}
-
-body.light-mode main section {
-    background-color: #f4f6fb;
-    border-color: #005b96;
-}
-
-body.light-mode main p,
-body.light-mode main li,
-body.light-mode figcaption strong {
-    color: #121016;
-}
-
-body.light-mode nav a {
-    color: #005b96;
-}
-
-body.light-mode nav a:hover {
-    background-color: #ff2a85;
-    color: #ffffff;
-}
-
-body.light-mode h2 {
-    background-color: #e9e4f5;
-    color: #8a5a00;
-}
-
-body.light-mode figure {
-    background-color: #ffffff;
-}
-
-body.light-mode figcaption {
-    background-color: #e3ecf5;
-    color: #004777;
-}
-
-body.light-mode label {
-    color: #005b96;
-}
-
-body.light-mode input,
-body.light-mode select,
-body.light-mode textarea {
-    background-color: #ffffff;
-    color: #121016;
-}
-
-body.light-mode .about-banner {
-    background-image: linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.82)), url('background.jpg');
-}
-
-body.light-mode footer {
-    color: #4a4857;
 }
 
 /*headings*/
@@ -199,8 +140,9 @@ footer {
     padding: 20px;
     color: #8a889b;
 }
-html{
-    scroll-behavior:smooth;
+
+html {
+    scroll-behavior: smooth;
 }
 
 /* Booking Form Styling */
@@ -295,6 +237,70 @@ a:focus, button:focus, input:focus, select:focus, textarea:focus {
     color: #ffe600;
     font-size: 0.85rem;
     font-weight: normal;
+}
+
+/* FIXED: Moved body.light-mode block from near the top to after base element styles so light-mode rules aren't overridden later in the stylesheet */
+body.light-mode {
+    background: #ffffff;
+    color: #121016;
+}
+
+body.light-mode main section {
+    background-color: #f4f6fb;
+    border-color: #005b96;
+}
+
+body.light-mode main p,
+body.light-mode main li,
+body.light-mode figcaption strong {
+    color: #121016;
+}
+
+body.light-mode nav a {
+    color: #005b96;
+}
+
+body.light-mode nav a:hover {
+    background-color: #ff2a85;
+    color: #ffffff;
+}
+
+body.light-mode h2 {
+    background-color: #e9e4f5;
+    color: #8a5a00;
+}
+
+body.light-mode figure {
+    background-color: #ffffff;
+}
+
+body.light-mode figcaption {
+    background-color: #e3ecf5;
+    color: #004777;
+}
+
+body.light-mode label {
+    color: #005b96;
+}
+
+body.light-mode input,
+body.light-mode select,
+body.light-mode textarea {
+    background-color: #ffffff;
+    color: #121016;
+}
+
+body.light-mode .about-banner {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.82)), url('background.jpg');
+}
+
+/* FIXED: Added light-mode styling for .required-label::after so "(Required)" is readable on light backgrounds */
+body.light-mode .required-label::after {
+    color: #8a5a00;
+}
+
+body.light-mode footer {
+    color: #4a4857;
 }
 
 /* Task 2: RESPONSIVE MEDIA QUERIES */
