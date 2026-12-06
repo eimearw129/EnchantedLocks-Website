@@ -7,19 +7,17 @@ body {
     padding: 20px;
 }
 
-/* Title glow animation */
+/* CHANGED: Neutral warm champagne & soft silver glow so the title isn't harsh across light/dark mode */
 @keyframes neonPulse {
     0%, 100% {
         text-shadow:
-            0 0 10px rgba(255, 42, 133, 0.95),
-            0 0 24px rgba(255, 42, 133, 0.75),
-            0 0 42px rgba(255, 42, 133, 0.45);
+            0 0 8px rgba(235, 216, 186, 0.55),
+            0 0 18px rgba(215, 192, 160, 0.28);
     }
     50% {
         text-shadow:
-            0 0 12px rgba(0, 242, 254, 0.95),
-            0 0 28px rgba(0, 242, 254, 0.8),
-            0 0 48px rgba(0, 242, 254, 0.5);
+            0 0 10px rgba(214, 219, 230, 0.55),
+            0 0 22px rgba(190, 198, 214, 0.28);
     }
 }
 
@@ -30,15 +28,15 @@ header {
     margin-bottom: 30px;
 }
 
-/* Main Shop Title */
+/* CHANGED: Softer warm-champagne title color paired with the neutral glow */
 header h1 {
     font-family: "Limelight", sans-serif;
     font-size: 3.5rem;
-    color: #ff2a85;
+    color: #f3dfc1;
     text-transform: uppercase;
     letter-spacing: 2px;
     margin: 0 0 15px 0;
-    animation: neonPulse 2.5s ease-in-out infinite;
+    animation: neonPulse 3.5s ease-in-out infinite;
 }
 
 /* Big Navigation Links */
@@ -55,21 +53,21 @@ nav a {
     text-decoration: none;
     font-size: 1.8rem;       
     font-weight: bold;
-    color: #00f2fe;          
+    color: #9ad7dc;          
     padding: 8px 20px;
     border-radius: 8px;
     transition: background-color 0.3s;
 }
 
 nav a:hover {
-    background-color: #ff2a85;
+    background-color: #c86d8d;
     color: #ffffff;
 }
 
 /*headings*/
 h2 {
     font-family: "Limelight", sans-serif;
-    color: #ffe600; 
+    color: #f0d78c; 
     font-size: 2.2rem;
     background-color: #251c35; 
     padding: 10px 18px;
@@ -82,7 +80,7 @@ main p {
     font-family: "Limelight", sans-serif;
     font-size: 1.3rem;
     line-height: 1.6;
-    color: #ffffff;
+    color: #f4f4f9;
 }
 
 /* Regular list items */
@@ -94,7 +92,7 @@ main li {
 /*Boxes around text*/
 main section {
     background-color: #1a1523; 
-    border: 2px solid #00f2fe;  
+    border: 2px solid #6b9ac4;  
     border-radius: 12px;
     padding: 25px;
     margin-bottom: 30px;
@@ -111,7 +109,7 @@ main section {
 figure {
     margin: 0;
     background-color: #1f182a;
-    border: 2px solid #ff2a85;
+    border: 2px solid #b86b88;
     border-radius: 12px;
     overflow: hidden;
     text-align: center;
@@ -125,8 +123,8 @@ figure img {
 
 /* Who did the hair captions */
 figcaption {
-    background-color: #311b43; 
-    color: #00f2fe;             
+    background-color: #2c2038; 
+    color: #b7dce0;             
     padding: 12px;
     font-size: 1rem;
 }
@@ -138,7 +136,7 @@ figcaption strong {
 footer {
     text-align: center;
     padding: 20px;
-    color: #8a889b;
+    color: #9a96a8;
 }
 
 html {
@@ -170,27 +168,27 @@ html {
 
 label {
     font-weight: bold;
-    color: #00f2fe;
+    color: #9ad7dc;
     font-size: 1.1rem;
 }
 
 input, select, textarea {
     background-color: #121016;
-    border: 2px solid #ff2a85;
+    border: 2px solid #b86b88;
     border-radius: 8px;
     padding: 12px;
-    color: #ffffff;
+    color: #f4f4f9;
     font-size: 1rem;
     font-family: inherit;
 }
 
 input:focus, select:focus, textarea:focus {
     outline: none;
-    border-color: #ffe600;
+    border-color: #e6cb8a;
 }
 
 .btn-submit {
-    background-color: #ff2a85;
+    background-color: #b86b88;
     color: #ffffff;
     font-family: "Limelight", sans-serif;
     font-size: 1.2rem;
@@ -203,19 +201,19 @@ input:focus, select:focus, textarea:focus {
 }
 
 .btn-submit:hover {
-    background-color: #00f2fe;
+    background-color: #6b9ac4;
     color: #121016;
     transform: scale(1.01);
 }
 
 /* Section Background Image */
 .about-banner {
-    background-image: linear-gradient(rgba(18, 16, 22, 0.75), rgba(18, 16, 22, 0.75)), url('background.jpg');
+    background-image: linear-gradient(rgba(18, 16, 22, 0.78), rgba(18, 16, 22, 0.78)), url('background.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     padding: 40px;
-    border: 2px solid #ff2a85; /* Matching your neon pink border theme */
+    border: 2px solid #b86b88;
 }
 
 /* dyslexia readability improvements*/
@@ -227,80 +225,87 @@ main p, main li {
 
 /* High-Contrast keyboard focus for accessibility*/
 a:focus, button:focus, input:focus, select:focus, textarea:focus {
-    outline: 3px solid #ffe600;
+    outline: 3px solid #e6cb8a;
     outline-offset: 3px;
 }
 
 /*Colour Blindness / Form Support: clear text cues for feilds*/
 .required-label::after {
     content: " (Required)";
-    color: #ffe600;
+    color: #e6cb8a;
     font-size: 0.85rem;
     font-weight: normal;
 }
 
-/* FIXED: Moved body.light-mode block from near the top to after base element styles so light-mode rules aren't overridden later in the stylesheet */
+/* CHANGED: Warm cream/stone light mode for lower eye strain and smoother transition from dark mode */
 body.light-mode {
-    background: #ffffff;
-    color: #121016;
+    background: #f5f1ea;
+    color: #1c1922;
+}
+
+/* CHANGED: Darkened title ink & softened glow in light mode so it stays readable on cream */
+body.light-mode header h1 {
+    color: #4a3b2c;
+    text-shadow: 0 0 10px rgba(160, 138, 108, 0.25);
 }
 
 body.light-mode main section {
-    background-color: #f4f6fb;
-    border-color: #005b96;
+    background-color: #fcfaf7;
+    border-color: #7c98ab;
 }
 
 body.light-mode main p,
 body.light-mode main li,
 body.light-mode figcaption strong {
-    color: #121016;
+    color: #1c1922;
 }
 
 body.light-mode nav a {
-    color: #005b96;
+    color: #2f5873;
 }
 
 body.light-mode nav a:hover {
-    background-color: #ff2a85;
+    background-color: #b86b88;
     color: #ffffff;
 }
 
 body.light-mode h2 {
-    background-color: #e9e4f5;
-    color: #8a5a00;
+    background-color: #ebe4d8;
+    color: #5c4318;
 }
 
 body.light-mode figure {
-    background-color: #ffffff;
+    background-color: #fcfaf7;
+    border-color: #b86b88;
 }
 
 body.light-mode figcaption {
-    background-color: #e3ecf5;
-    color: #004777;
+    background-color: #e6ecee;
+    color: #26465b;
 }
 
 body.light-mode label {
-    color: #005b96;
+    color: #2f5873;
 }
 
 body.light-mode input,
 body.light-mode select,
 body.light-mode textarea {
-    background-color: #ffffff;
-    color: #121016;
+    background-color: #fcfaf7;
+    color: #1c1922;
+    border-color: #9e6b80;
 }
 
 body.light-mode .about-banner {
-    background-image: linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.82)), url('background.jpg');
+    background-image: linear-gradient(rgba(245, 241, 234, 0.86), rgba(245, 241, 234, 0.86)), url('background.jpg');
 }
 
-/* FIXED: Added light-mode styling for .required-label::after so "(Required)" is readable on light backgrounds */
 body.light-mode .required-label::after {
-    color: #8a5a00;
+    color: #6b4e16;
 }
 
 body.light-mode footer {
-    color: #4a4857;
+    color: #5a5566;
 }
 
 /* Task 2: RESPONSIVE MEDIA QUERIES */
