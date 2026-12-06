@@ -29,6 +29,10 @@
 
 <!-- Main Content -->
     <main>
+
+        <!-- Dark/Light mode toggle-->
+        <button id="themeBtn" type="button" class="btn-submit">Light/Dark Mode</button>
+        
         <section>
             <h2>Contact Nina</h2>
             <p>Got a question about a bold new look, product recommendations, or booking an appointment? Fill out the form below!</p>
@@ -72,20 +76,6 @@
         <p>© 2026 Enchanted Locks. Stay Bold.</p>
     </footer>
 
-<script>
-        document.getElementById("contactForm").addEventListener("submit", function(e) {
-            e.preventDefault();
-            let name = document.getElementById("name").value.trim();
-
-            if (name === "") {
-                alert("Please enter your name.");
-                return;
-            }
-
-            alert("Thanks for reaching out, " + name + "!");
-            this.reset();
-        });
-</script>
-
+    <script src="script.js"></script>
 </body>
 </html>

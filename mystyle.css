@@ -7,9 +7,6 @@ body {
     padding: 20px;
 }
 
-
-
-
 /* Title glow animation */
 @keyframes neonPulse {
     0%, 100% {
@@ -25,8 +22,6 @@ body {
             0 0 48px rgba(0, 242, 254, 0.5);
     }
 }
-
-
 /* Navigation bar and header styling */
 
 header {
@@ -69,6 +64,65 @@ nav a {
 nav a:hover {
     background-color: #ff2a85;
     color: #ffffff;
+}
+
+/* Toggle dark/light mode */
+body.light-mode {
+    background: #ffffff;
+    color: #121016;
+}
+
+body.light-mode main section {
+    background-color: #f4f6fb;
+    border-color: #005b96;
+}
+
+body.light-mode main p,
+body.light-mode main li,
+body.light-mode figcaption strong {
+    color: #121016;
+}
+
+body.light-mode nav a {
+    color: #005b96;
+}
+
+body.light-mode nav a:hover {
+    background-color: #ff2a85;
+    color: #ffffff;
+}
+
+body.light-mode h2 {
+    background-color: #e9e4f5;
+    color: #8a5a00;
+}
+
+body.light-mode figure {
+    background-color: #ffffff;
+}
+
+body.light-mode figcaption {
+    background-color: #e3ecf5;
+    color: #004777;
+}
+
+body.light-mode label {
+    color: #005b96;
+}
+
+body.light-mode input,
+body.light-mode select,
+body.light-mode textarea {
+    background-color: #ffffff;
+    color: #121016;
+}
+
+body.light-mode .about-banner {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.82)), url('background.jpg');
+}
+
+body.light-mode footer {
+    color: #4a4857;
 }
 
 /*headings*/

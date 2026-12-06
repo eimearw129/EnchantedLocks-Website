@@ -28,6 +28,10 @@
     </header>
 
     <main>
+
+        <!-- Dark/Light mode toggle-->
+        <button id="themeBtn" type="button" class="btn-submit">Light/Dark Mode</button>
+        
         <section>
             <h2>Book Your Session</h2>
             <p>Ready for your bold transformation? Fill out the details below to request your slot with Nina.</p>
@@ -87,21 +91,8 @@
     <footer>
         <p>© 2026 Enchanted Locks. Stay Bold.</p>
     </footer>
-
-    <script>
-        document.getElementById("bookingForm").addEventListener("submit", function(e) {
-            e.preventDefault();
-            let name = document.getElementById("name").value.trim();
-
-            if (name === "") {
-                alert("Please enter your name.");
-                return;
-            }
-
-            alert("Thanks, " + name + "! Nina has received your appointment request. If you have any questions, please go to our contact page!");
-            this.reset();
-        });
-    </script>
-
+    
+    <script src="script.js"></script>
 </body>
+
 </html>
